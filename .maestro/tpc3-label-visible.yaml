@@ -1,0 +1,6 @@
+appId: host.exp.exponent
+---
+- extendedWaitUntil:
+    visible: "Hi! My name is Luís Carlos Guimarães!"
+    timeout: 10000
+- assertVisible: "Hi! My name is Luís Carlos Guimarães!"
